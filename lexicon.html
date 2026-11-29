@@ -4536,8 +4536,8 @@ try {
       if (isRevealed) {
         html += '<span class="vol-word">' + esc(d.word) + '</span> ' +
                 '<span class="vol-pron">(' + esc(d.pron) + ')</span>: ' +
-                '<span class="vol-def">' + esc(d.def) + '.</span> ' +
-                '<span class="vol-why">' + esc(d.why) + '</span>';
+                '<span class="vol-def">' + esc(d.def) + '</span> ' +
+                '<span class="vol-why">' + esc(String(d.why).replace(/\.\s*$/, '').replace(/^./, function (c) { return c.toLowerCase(); })) + '</span>';
       }
       html += '</div></div>';
     });
